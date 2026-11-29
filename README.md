@@ -1,4 +1,3 @@
-# MTN-Churn-Analysis
 # MTN Nigeria Customer Churn Analysis
 An end-to-end churn analysis of MTN Nigeria subscriptions (January-March 2025): exploratory data analysis and statistical testing in Python, an interactive Power BI dashboard, and a presentation of the findings and recommendations.
 
